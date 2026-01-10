@@ -1015,12 +1015,12 @@ function LongList({ items }) {
   });
   
   return (
-    <div ref={parentRef} style={{ height: '500px', overflow: 'auto' }}>
-      <div style={{ height: `${virtualizer.getTotalSize()}px` }}>
+    <div ref={parentRef} style={ { height: '500px', overflow: 'auto' } }>
+      <div style={ { height: `${virtualizer.getTotalSize()}px` } }>
         {virtualizer.getVirtualItems().map(virtualItem => (
           <div
             key={virtualItem.key}
-            style={{
+            style={ {
               position: 'absolute',
               top: 0,
               left: 0,
